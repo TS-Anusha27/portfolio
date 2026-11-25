@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anusha T S — AI &amp; Data Science Portfolio</title>
+  <meta name="description" content="Portfolio of Anusha T S, second-year B.Tech AI &amp; Data Science student at Sri Shakthi Institute of Engineering and Technology, hackathon builder with Team NeuroX, and President of the ASI Student Chapter.">
+  <meta name="keywords" content="Anusha T S, AI, Data Science, Computer Vision, Portfolio, Team NeuroX, ASI Student Chapter, Coimbatore">
+  <meta name="author" content="Anusha T S">
+  <meta name="theme-color" content="#0A1F44">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Anusha T S — AI &amp; Data Science Portfolio">
+  <meta property="og:description" content="I turn ideas into working AI-driven solutions, from concept to prototype. Explore projects in AI, Computer Vision, and full-stack web apps.">
+  <meta property="og:type" content="website">
+
+  <!-- Emoji Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230A1F44%22/><text x=%2250%25%22 y=%2254%25%22 dominant-baseline=%22central%22 text-anchor=%22middle%22 font-size=%2254%22>%E2%9C%A8</text></svg>">
+
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- =========================================================
+       1. NAVBAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a href="#home" class="brand-logo" aria-label="Anusha T S — Home">
+        <span class="monogram-badge">AT</span>
+        <span class="brand-name">Anusha T S</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links" role="list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#leadership" class="nav-link" data-section="leadership">Leadership</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <a
+            href="assets/Anusha_TS_Resume.pdf"
+            class="btn btn-sm btn-gold"
+            download="Anusha_TS_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i data-lucide="download" aria-hidden="true"></i>
+            <span>Download Resume</span>
+          </a>
+
+          <button
+            type="button"
+            class="theme-toggle"
+            id="theme-toggle"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+            title="Toggle dark/light theme"
+          >
+            <i data-lucide="moon" class="theme-icon-dark" aria-hidden="true"></i>
+            <i data-lucide="sun" class="theme-icon-light" aria-hidden="true" hidden></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. HERO
+         ========================================================= -->
+    <section class="hero-section" id="home" aria-labelledby="hero-heading">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              <span>Coimbatore, Tamil Nadu, India</span>
+            </p>
+
+            <h1 class="hero-title" id="hero-heading">Anusha T S</h1>
+
+            <p class="hero-role" aria-live="polite">
+              <span class="role-prefix">Role:</span>
+              <span id="typing-role" class="typing-text">AI &amp; Data Science Undergraduate</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </p>
+
+            <p class="hero-pitch">
+              I turn ideas into working AI-driven solutions, from concept to prototype.
+            </p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-gold">
+                <span>View Projects</span>
+                <i data-lucide="arrow-down-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="assets/Anusha_TS_Resume.pdf"
+                class="btn btn-outline-light"
+                download="Anusha_TS_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i data-lucide="file-text" aria-hidden="true"></i>
+                <span>Download Resume</span>
+              </a>
+              <a href="#contact" class="btn btn-ghost-light">
+                <span>Contact Me</span>
+              </a>
+            </div>
+
+            <div class="hero-socials" aria-label="Social links">
+              <a
+                href="https://github.com/TS-Anusha27"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                aria-label="Anusha T S on GitHub"
+              >
+                <i data-lucide="github" aria-hidden="true"></i>
+                <span>GitHub</span>
+              </a>
+              <a
+                href="https://linkedin.com/in/anusha-ts"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-pill"
+                aria-label="Anusha T S on LinkedIn"
+              >
+                <i data-lucide="linkedin" aria-hidden="true"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a
+                href="mailto:tsanusha27@gmail.com"
+                class="social-pill"
+                aria-label="Email Anusha T S at tsanusha27@gmail.com"
+              >
+                <i data-lucide="mail" aria-hidden="true"></i>
+                <span>tsanusha27@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-avatar-wrap">
+            <!-- PHOTO SLOT: Drop your professional photo at assets/profile.jpg later.
+                 JS checks if assets/profile.jpg loads and replaces the "AT" monogram automatically. -->
+            <div class="avatar-ring avatar-ring-lg" data-profile-avatar>
+              <div class="avatar-inner">
+                <span class="avatar-monogram" aria-hidden="true">AT</span>
+                <img class="avatar-photo" alt="Portrait of Anusha T S" hidden>
+              </div>
+            </div>
+            <p class="hero-avatar-caption">B.Tech AI &amp; Data Science &bull; Team NeuroX</p>
+          </div>
+        </div>
+
+        <!-- Stat Strip with Animated Counters -->
+        <div class="stat-strip" aria-label="Key milestones">
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="4" data-decimals="0">4</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="3" data-decimals="0">3</span>
+            <span class="stat-label">Semesters Completed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value" data-counter data-target="8.0" data-decimals="1">8.0</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value stat-value-text">President</span>
+            <span class="stat-label">ASI Student Chapter</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ABOUT
+         ========================================================= -->
+    <section class="section section-alt" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Profile</span>
+          <h2 class="section-title" id="about-heading">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <!-- PHOTO SLOT: Automatically switches to assets/profile.jpg if present in assets/ -->
+            <div class="avatar-ring avatar-ring-md" data-profile-avatar>
+              <div class="avatar-inner">
+                <span class="avatar-monogram" aria-hidden="true">AT</span>
+                <img class="avatar-photo" alt="Portrait of Anusha T S" hidden>
+              </div>
+            </div>
+            <div class="about-meta-card">
+              <div class="about-meta-row">
+                <i data-lucide="graduation-cap" aria-hidden="true"></i>
+                <span>Sri Shakthi Institute of Engineering and Technology</span>
+              </div>
+              <div class="about-meta-row">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <span>Coimbatore, Tamil Nadu, India</span>
+              </div>
+              <div class="about-meta-row">
+                <i data-lucide="briefcase" aria-hidden="true"></i>
+                <span>Seeking AI, Data Science &amp; Software Internships</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-body reveal">
+            <p class="about-lead">
+              I am a second-year B.Tech Artificial Intelligence and Data Science student at Sri Shakthi Institute of Engineering and Technology, Coimbatore.
+            </p>
+            <p>
+              I build practical AI and web projects that connect machine learning models with usable interfaces, from healthcare coordination portals to real-time driver monitoring prototypes. As an active hackathon participant with Team NeuroX, I enjoy rapid prototyping under real-world constraints.
+            </p>
+            <p>
+              Alongside building technical systems, I serve as President of our college's Analytics Society of India (ASI) Student Chapter, fostering student-led AI innovation and industry connect. I am currently seeking internships in AI, data science, and software development.
+            </p>
+
+            <div class="about-tags-grid">
+              <div class="about-tag-group">
+                <h3 class="tag-group-title">Interests</h3>
+                <ul class="chip-list" role="list">
+                  <li class="chip">Applied AI</li>
+                  <li class="chip">Computer Vision</li>
+                  <li class="chip">Data Science</li>
+                  <li class="chip">AI Research</li>
+                  <li class="chip">Hackathons</li>
+                  <li class="chip">Open Source</li>
+                </ul>
+              </div>
+
+              <div class="about-tag-group">
+                <h3 class="tag-group-title">Languages</h3>
+                <ul class="chip-list" role="list">
+                  <li class="chip chip-subtle">English</li>
+                  <li class="chip chip-subtle">Tamil</li>
+                  <li class="chip chip-subtle">Telugu</li>
+                  <li class="chip chip-subtle">Hindi</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PROJECTS
+         ========================================================= -->
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header section-header-row reveal">
+          <div>
+            <span class="section-kicker">Selected Work</span>
+            <h2 class="section-title" id="projects-heading">Projects</h2>
+            <p class="section-subtitle">
+              AI prototypes, computer vision pipelines, and full-stack web applications. Inspect any screenshot to zoom, or open full project details.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-chip active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="ai-cv" aria-pressed="false">AI &amp; CV</button>
+            <button type="button" class="filter-chip" data-filter="web-app" aria-pressed="false">Web &amp; App</button>
+            <button type="button" class="filter-chip" data-filter="hackathon" aria-pressed="false">Hackathon</button>
+          </div>
+        </div>
+
+        <div class="projects-list" id="projects-list">
+          <!-- Project 1: HealthVerse -->
+          <article class="project-card reveal" data-project-id="healthverse" data-categories="web-app">
+            <div class="project-visual">
+              <div class="carousel" data-carousel="healthverse">
+                <div class="mockup-browser">
+                  <div class="mockup-browser-bar">
+                    <div class="browser-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <span class="browser-url">healthverse-tan.vercel.app</span>
+                    <button
+                      type="button"
+                      class="zoom-trigger"
+                      data-zoom-project="healthverse"
+                      aria-label="Zoom HealthVerse screenshot"
+                      title="Expand screenshot"
+                    >
+                      <i data-lucide="maximize-2" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <div class="mockup-viewport">
+                    <button type="button" class="carousel-stage-btn" data-zoom-project="healthverse" aria-label="Open HealthVerse gallery in lightbox">
+                      <img
+                        src="assets/projects/healthverse-home.png"
+                        alt="HealthVerse patient dashboard showing health score, quick actions, and healthcare coordination overview"
+                        class="carousel-main-img"
+                        loading="lazy"
+                      >
+                    </button>
+                  </div>
+                </div>
+
+                <div class="carousel-controls">
+                  <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous HealthVerse screenshot">
+                    <i data-lucide="chevron-left" aria-hidden="true"></i>
+                  </button>
+                  <p class="carousel-caption" data-carousel-caption>Patient Portal Dashboard &amp; Health Score</p>
+                  <button type="button" class="carousel-btn" data-carousel-next aria-label="Next HealthVerse screenshot">
+                    <i data-lucide="chevron-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="carousel-thumbs" role="tablist" aria-label="HealthVerse screenshots">
+                  <button type="button" class="thumb-btn active" data-slide-index="0" aria-label="Slide 1: Patient Portal Dashboard">
+                    <img src="assets/projects/healthverse-home.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="1" aria-label="Slide 2: Medicine Reminders and Nearby Hospitals">
+                    <img src="assets/projects/healthverse-medicines-hospitals.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="2" aria-label="Slide 3: Find Doctor and Book Appointment">
+                    <img src="assets/projects/healthverse-find-book.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="3" aria-label="Slide 4: ABHA-linked Health Records Timeline">
+                    <img src="assets/projects/healthverse-records.png" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-top">
+                <span class="project-badge">Web &amp; App</span>
+                <span class="project-badge badge-subtle">Role-Based Platform</span>
+              </div>
+
+              <h3 class="project-title">
+                <button type="button" class="project-title-btn" data-open-modal="healthverse">
+                  HealthVerse — Healthcare Coordination Platform
+                </button>
+              </h3>
+              <p class="project-summary">
+                Web platform with separate interfaces for patients, doctors, and ambulance drivers, built around role-specific journeys.
+              </p>
+
+              <ul class="tech-badges" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <ul class="project-features">
+                <li>Health score dashboard, appointment booking, AI triage, and video consultation</li>
+                <li>Medicine reminders and blood donation requests inside the patient portal</li>
+                <li>Nearby hospitals with live wait time, queue length, and bed availability</li>
+                <li>ABHA-linked health records timeline and emergency SOS button</li>
+              </ul>
+
+              <div class="project-actions">
+                <a href="https://healthverse-tan.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-gold">
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  <span>Live Demo</span>
+                </a>
+                <a href="https://github.com/TS-Anusha27/healthverse.git" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost" data-open-modal="healthverse">
+                  <span>Full Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: EconLens AI -->
+          <article class="project-card reveal" data-project-id="econlens" data-categories="ai-cv">
+            <div class="project-visual">
+              <div class="carousel" data-carousel="econlens">
+                <div class="mockup-browser">
+                  <div class="mockup-browser-bar">
+                    <div class="browser-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <span class="browser-url">EconLens AI — Pollachi, Coimbatore District</span>
+                    <button
+                      type="button"
+                      class="zoom-trigger"
+                      data-zoom-project="econlens"
+                      aria-label="Zoom EconLens AI screenshot"
+                      title="Expand screenshot"
+                    >
+                      <i data-lucide="maximize-2" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <div class="mockup-viewport">
+                    <button type="button" class="carousel-stage-btn" data-zoom-project="econlens" aria-label="Open EconLens AI gallery in lightbox">
+                      <img
+                        src="assets/projects/econlens-overview.png"
+                        alt="EconLens AI overview showing potential vs output vs gap scoring and regional bottlenecks"
+                        class="carousel-main-img"
+                        loading="lazy"
+                      >
+                    </button>
+                  </div>
+                </div>
+
+                <div class="carousel-controls">
+                  <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous EconLens AI screenshot">
+                    <i data-lucide="chevron-left" aria-hidden="true"></i>
+                  </button>
+                  <p class="carousel-caption" data-carousel-caption>Potential vs Output vs Gap Overview (Pollachi)</p>
+                  <button type="button" class="carousel-btn" data-carousel-next aria-label="Next EconLens AI screenshot">
+                    <i data-lucide="chevron-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="carousel-thumbs" role="tablist" aria-label="EconLens AI screenshots">
+                  <button type="button" class="thumb-btn active" data-slide-index="0" aria-label="Slide 1: Regional Overview">
+                    <img src="assets/projects/econlens-overview.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="1" aria-label="Slide 2: Location Drill-Down">
+                    <img src="assets/projects/econlens-select-location.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="2" aria-label="Slide 3: Economic Health at a Glance">
+                    <img src="assets/projects/econlens-health-glance.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="3" aria-label="Slide 4: What-If Policy Simulator">
+                    <img src="assets/projects/econlens-simulator.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="4" aria-label="Slide 5: Side-by-Side Region Comparison">
+                    <img src="assets/projects/econlens-compare.png" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-top">
+                <span class="project-badge">AI &amp; Analytics</span>
+                <span class="project-badge badge-subtle">Team NeuroX</span>
+              </div>
+
+              <h3 class="project-title">
+                <button type="button" class="project-title-btn" data-open-modal="econlens">
+                  EconLens AI — Economic Opportunity &amp; Bottleneck Intelligence
+                </button>
+              </h3>
+              <p class="project-summary">
+                Analyzes why a region underperforms despite having resources and potential, with drill-down from country and state to district and local area.
+              </p>
+
+              <ul class="project-features">
+                <li>Potential vs output vs gap scoring and multi-level geographic drill-down (demo: Pollachi, Coimbatore District)</li>
+                <li>Economic health indicators, root-bottleneck analysis, and structured action plans</li>
+                <li>What-If policy simulator with adjustable levers to model regional impact</li>
+                <li>Side-by-side region comparison and an interactive "Ask EconLens AI" assistant</li>
+              </ul>
+
+              <div class="project-actions">
+                <a href="https://github.com/TS-Anusha27/Econlens-AI.git" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost" data-open-modal="econlens">
+                  <span>Full Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: DashCam Pro -->
+          <article class="project-card reveal" data-project-id="dashcam" data-categories="ai-cv hackathon">
+            <div class="project-visual">
+              <div class="carousel" data-carousel="dashcam">
+                <div class="mockup-browser">
+                  <div class="mockup-browser-bar">
+                    <div class="browser-dots" aria-hidden="true">
+                      <span></span><span></span><span></span>
+                    </div>
+                    <span class="browser-url">DashGuard Companion Dashboard</span>
+                    <button
+                      type="button"
+                      class="zoom-trigger"
+                      data-zoom-project="dashcam"
+                      aria-label="Zoom DashCam Pro screenshot"
+                      title="Expand screenshot"
+                    >
+                      <i data-lucide="maximize-2" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <div class="mockup-viewport">
+                    <button type="button" class="carousel-stage-btn" data-zoom-project="dashcam" aria-label="Open DashCam Pro gallery in lightbox">
+                      <img
+                        src="assets/projects/dashcam-dashboard.png"
+                        alt="DashGuard companion dashboard showing live view, playback, and accident clip monitoring"
+                        class="carousel-main-img"
+                        loading="lazy"
+                      >
+                    </button>
+                  </div>
+                </div>
+
+                <div class="carousel-controls">
+                  <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous DashCam Pro screenshot">
+                    <i data-lucide="chevron-left" aria-hidden="true"></i>
+                  </button>
+                  <p class="carousel-caption" data-carousel-caption>DashGuard Live View &amp; Playback Dashboard</p>
+                  <button type="button" class="carousel-btn" data-carousel-next aria-label="Next DashCam Pro screenshot">
+                    <i data-lucide="chevron-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="carousel-thumbs" role="tablist" aria-label="DashCam Pro screenshots">
+                  <button type="button" class="thumb-btn active" data-slide-index="0" aria-label="Slide 1: DashGuard Dashboard">
+                    <img src="assets/projects/dashcam-dashboard.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="1" aria-label="Slide 2: SOS Flow Explanation">
+                    <img src="assets/projects/dashcam-sos.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="2" aria-label="Slide 3: Configurable Alert Notifications">
+                    <img src="assets/projects/dashcam-alerts.png" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="3" aria-label="Slide 4: Prototype concept render">
+                    <img src="assets/projects/dashcam-device-concept.png" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-top">
+                <span class="project-badge">AI &amp; CV</span>
+                <span class="project-badge badge-gold">Hackathon &bull; Team NeuroX</span>
+              </div>
+
+              <h3 class="project-title">
+                <button type="button" class="project-title-btn" data-open-modal="dashcam">
+                  DashCam Pro — AI-Powered Road Safety System
+                </button>
+              </h3>
+              <p class="project-summary">
+                Dual-camera accident-prevention system pairing driver monitoring with road-facing hazard detection and automated emergency response.
+              </p>
+
+              <ul class="tech-badges" aria-label="Technologies used">
+                <li>Python</li>
+                <li>YOLOv8</li>
+                <li>MediaPipe</li>
+                <li>OpenCV</li>
+                <li>Sensor Fusion</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+
+              <ul class="project-features">
+                <li>Drowsiness detection using MediaPipe facial landmarks (EAR/MAR) and YOLOv8 road-hazard detection</li>
+                <li>GPS, gyroscope, and accelerometer fusion for accident detection with SMS-fallback SOS alerts offline</li>
+                <li>DashGuard companion dashboard with live view, playback, accident clips, and configurable alerts</li>
+                <li>Demo mode, SOS flow walkthrough, and multilingual support</li>
+              </ul>
+
+              <div class="project-actions">
+                <a href="https://github.com/TS-Anusha27/dashcam_pro.git" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost" data-open-modal="dashcam">
+                  <span>Full Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: HabitFlow -->
+          <article class="project-card reveal" data-project-id="habitflow" data-categories="web-app">
+            <div class="project-visual">
+              <div class="carousel carousel-phone" data-carousel="habitflow">
+                <div class="mockup-phone-stage">
+                  <div class="mockup-phone">
+                    <div class="phone-notch" aria-hidden="true">
+                      <span class="phone-speaker"></span>
+                    </div>
+                    <div class="phone-screen">
+                      <button type="button" class="carousel-stage-btn" data-zoom-project="habitflow" aria-label="Open HabitFlow gallery in lightbox">
+                        <img
+                          src="assets/projects/habitflow-dashboard.jpg"
+                          alt="HabitFlow mobile dashboard showing daily and weekly habits, XP level, and progress rings"
+                          class="carousel-main-img"
+                          loading="lazy"
+                        >
+                      </button>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    class="zoom-trigger zoom-trigger-float"
+                    data-zoom-project="habitflow"
+                    aria-label="Zoom HabitFlow screenshot"
+                    title="Expand screenshot"
+                  >
+                    <i data-lucide="maximize-2" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="carousel-controls">
+                  <button type="button" class="carousel-btn" data-carousel-prev aria-label="Previous HabitFlow screenshot">
+                    <i data-lucide="chevron-left" aria-hidden="true"></i>
+                  </button>
+                  <p class="carousel-caption" data-carousel-caption>Habit Dashboard, XP Level &amp; Progress Rings</p>
+                  <button type="button" class="carousel-btn" data-carousel-next aria-label="Next HabitFlow screenshot">
+                    <i data-lucide="chevron-right" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div class="carousel-thumbs" role="tablist" aria-label="HabitFlow screenshots">
+                  <button type="button" class="thumb-btn active" data-slide-index="0" aria-label="Slide 1: Habit Dashboard">
+                    <img src="assets/projects/habitflow-dashboard.jpg" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="1" aria-label="Slide 2: Streaks and Top-Streak Ranking">
+                    <img src="assets/projects/habitflow-streaks.jpg" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="2" aria-label="Slide 3: Progress Heatmap and 14-Day Chart">
+                    <img src="assets/projects/habitflow-progress.jpg" alt="" loading="lazy">
+                  </button>
+                  <button type="button" class="thumb-btn" data-slide-index="3" aria-label="Slide 4: Habit Notes">
+                    <img src="assets/projects/habitflow-notes.jpg" alt="" loading="lazy">
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta-top">
+                <span class="project-badge">Web &amp; App</span>
+                <span class="project-badge badge-subtle">Mobile-First</span>
+              </div>
+
+              <h3 class="project-title">
+                <button type="button" class="project-title-btn" data-open-modal="habitflow">
+                  HabitFlow — Habit &amp; Goal Tracking App
+                </button>
+              </h3>
+              <p class="project-summary">
+                Mobile-friendly application for daily and weekly habit consistency, streak tracking, XP progression, and personal reflections.
+              </p>
+
+              <ul class="tech-badges" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Firebase Authentication</li>
+                <li>Cloud Firestore</li>
+                <li>Chart.js</li>
+              </ul>
+
+              <ul class="project-features">
+                <li>Daily and weekly habits with streak tracking, XP levels, and top-streak ranking</li>
+                <li>Monthly activity heatmap, progress rings, and a 14-day completion Chart.js view</li>
+                <li>Dedicated notes section paired with habit tracking</li>
+                <li>Firebase Authentication and Cloud Firestore for synchronized cross-device data</li>
+              </ul>
+
+              <div class="project-actions">
+                <!-- PLACEHOLDER LINK: Replace https://github.com/TS-Anusha27 with the dedicated HabitFlow repository URL when ready -->
+                <a href="https://github.com/TS-Anusha27" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <i data-lucide="github" aria-hidden="true"></i>
+                  <span>GitHub</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-ghost" data-open-modal="habitflow">
+                  <span>Full Details</span>
+                  <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. LEADERSHIP & EXPERIENCE
+         ========================================================= -->
+    <section class="section section-alt" id="leadership" aria-labelledby="leadership-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Community &amp; Teamwork</span>
+          <h2 class="section-title" id="leadership-heading">Leadership &amp; Experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="timeline-card timeline-card-featured">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">AY 2026–2027</span>
+                  <h3 class="timeline-title">President, Analytics Society of India (ASI) Student Chapter</h3>
+                  <p class="timeline-org">Sri Shakthi Institute of Engineering and Technology, Coimbatore</p>
+                </div>
+                <span class="role-badge">Leadership</span>
+              </div>
+
+              <ul class="timeline-details">
+                <li>
+                  Led the official chapter inauguration on <strong>24 August 2026</strong> alongside the <strong>"Demystifying AI" Master Class</strong> with experts from IIM Bangalore's Data Centre and Analytics Lab (DCAL), including Dr. U Dinesh Kumar (President, ASI) and Mr. Sunil S (Manager, ASI).
+                </li>
+                <li>
+                  Organized the program featuring a leadership investiture ceremony, interactive Q&amp;A session, and a quiz with prize distribution.
+                </li>
+              </ul>
+
+              <div class="chapter-goals">
+                <h4 class="goals-heading">Chapter Focus Areas</h4>
+                <ul class="chip-list" role="list">
+                  <li class="chip">Analytics Education</li>
+                  <li class="chip">AI Innovation &amp; Project Incubation</li>
+                  <li class="chip">Industry Connect</li>
+                  <li class="chip">Student Leadership Development</li>
+                </ul>
+              </div>
+
+              <div class="timeline-highlight-box">
+                <div class="highlight-copy">
+                  <i data-lucide="file-text" aria-hidden="true"></i>
+                  <div>
+                    <strong>Chapter Inauguration &amp; Master Class Brochure</strong>
+                    <span>Official event program from 24 August 2026</span>
+                  </div>
+                </div>
+                <a
+                  href="assets/ASI_Student_Chapter_Inauguration_Brochure.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-sm btn-gold"
+                >
+                  <i data-lucide="external-link" aria-hidden="true"></i>
+                  <span>View Event Brochure</span>
+                </a>
+              </div>
+
+              <!-- EVENT PHOTOS SLOT: Add assets/asi-event-1.jpg and assets/asi-event-2.jpg to display the gallery automatically.
+                   JS checks for both files and reveals this container only when at least one image exists. -->
+              <div class="event-gallery" id="asi-event-gallery" hidden>
+                <h4 class="goals-heading">Event Highlights</h4>
+                <div class="event-gallery-grid" id="asi-event-gallery-grid"></div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="users"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">Hackathons</span>
+                  <h3 class="timeline-title">Team Member, Team NeuroX</h3>
+                  <p class="timeline-org">Collaborative AI &amp; Software Prototyping</p>
+                </div>
+                <span class="role-badge badge-subtle">Builder</span>
+              </div>
+              <p class="timeline-copy">
+                Collaborates with Team NeuroX to design and ship working AI and computer vision prototypes under hackathon timelines, including DashCam Pro and EconLens AI.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. SKILLS
+         ========================================================= -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Capabilities</span>
+          <h2 class="section-title" id="skills-heading">Technical Skills</h2>
+          <p class="section-subtitle">
+            Core languages, frameworks, AI tooling, and computer science foundations applied across projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="code-2"></i></span>
+              <h3>Programming</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>Python</span><small>Proficient</small></li>
+              <li class="skill-chip"><span>JavaScript</span><small>Proficient</small></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="globe"></i></span>
+              <h3>Web</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>HTML</span><small>Proficient</small></li>
+              <li class="skill-chip"><span>CSS</span><small>Proficient</small></li>
+              <li class="skill-chip"><span>DOM</span><small>Proficient</small></li>
+              <li class="skill-chip"><span>Asynchronous JavaScript</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>WebSockets</span><small>Working knowledge</small></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="eye"></i></span>
+              <h3>AI / Computer Vision</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>YOLOv8</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>MediaPipe</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>OpenCV</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>Applied Computer Vision</span><small>Working knowledge</small></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="database"></i></span>
+              <h3>Databases &amp; Cloud</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>Firebase Authentication</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>Cloud Firestore</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>PostgreSQL</span><small>Working knowledge</small></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="bar-chart-3"></i></span>
+              <h3>Data Visualization</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>Chart.js</span><small>Working knowledge</small></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="cpu"></i></span>
+              <h3>Core CS</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>Data Structures &amp; Algorithms</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>OOP</span><small>Proficient</small></li>
+              <li class="skill-chip"><span>Discrete Mathematics</span><small>Working knowledge</small></li>
+              <li class="skill-chip"><span>Graph Theory</span><small>Working knowledge</small></li>
+            </ul>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true"><i data-lucide="wrench"></i></span>
+              <h3>Tools</h3>
+            </div>
+            <ul class="skill-chips" role="list">
+              <li class="skill-chip"><span>Git</span><small>Proficient</small></li>
+              <li class="skill-chip"><span>GitHub</span><small>Proficient</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. EDUCATION
+         ========================================================= -->
+    <section class="section section-alt" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Academic Background</span>
+          <h2 class="section-title" id="education-heading">Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="graduation-cap"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">Second Year &bull; 3 Semesters Completed</span>
+                  <h3 class="timeline-title">B.Tech, Artificial Intelligence and Data Science</h3>
+                  <p class="timeline-org">Sri Shakthi Institute of Engineering and Technology, Coimbatore (Autonomous, affiliated to Anna University)</p>
+                </div>
+                <span class="metric-pill">CGPA: 8.0</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="book-open"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">Senior Secondary</span>
+                  <h3 class="timeline-title">Class XII</h3>
+                  <p class="timeline-org">DAV Public School, Hyderabad</p>
+                </div>
+                <span class="metric-pill">86%</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <i data-lucide="book"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <span class="timeline-period">Secondary</span>
+                  <h3 class="timeline-title">Class X</h3>
+                  <p class="timeline-org">DAV Public School, Hyderabad</p>
+                </div>
+                <span class="metric-pill">84.6%</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. CONTACT
+         ========================================================= -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Get in Touch</span>
+          <h2 class="section-title" id="contact-heading">Contact</h2>
+          <p class="section-subtitle">
+            Open to internships and collaborations in AI, data science and software development.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact-note">
+              Reach out for internship opportunities, applied AI collaborations, or hackathon discussions.
+            </p>
+
+            <ul class="contact-list" role="list">
+              <li>
+                <a href="mailto:tsanusha27@gmail.com" class="contact-item">
+                  <span class="contact-icon" aria-hidden="true"><i data-lucide="mail"></i></span>
+                  <span>
+                    <strong>Email</strong>
+                    <small>tsanusha27@gmail.com</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://linkedin.com/in/anusha-ts" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <span class="contact-icon" aria-hidden="true"><i data-lucide="linkedin"></i></span>
+                  <span>
+                    <strong>LinkedIn</strong>
+                    <small>linkedin.com/in/anusha-ts</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/TS-Anusha27" target="_blank" rel="noopener noreferrer" class="contact-item">
+                  <span class="contact-icon" aria-hidden="true"><i data-lucide="github"></i></span>
+                  <span>
+                    <strong>GitHub</strong>
+                    <small>github.com/TS-Anusha27</small>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <div class="contact-item contact-item-static">
+                  <span class="contact-icon" aria-hidden="true"><i data-lucide="map-pin"></i></span>
+                  <span>
+                    <strong>Location</strong>
+                    <small>Coimbatore, Tamil Nadu, India</small>
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form reveal"
+            id="contact-form"
+            action="mailto:tsanusha27@gmail.com"
+            method="post"
+            enctype="text/plain"
+            novalidate
+          >
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                autocomplete="name"
+                placeholder="Your full name"
+                required
+              >
+              <span class="field-error" id="error-name" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                autocomplete="email"
+                placeholder="you@example.com"
+                required
+              >
+              <span class="field-error" id="error-email" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="5"
+                placeholder="Share a note about an internship, project, or collaboration..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-gold btn-block">
+              <i data-lucide="send" aria-hidden="true"></i>
+              <span>Send Message</span>
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="monogram-badge monogram-sm">AT</span>
+        <p class="footer-copy">&copy; 2026 Anusha T S</p>
+      </div>
+
+      <nav class="footer-links" aria-label="Footer quick links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#leadership">Leadership</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://github.com/TS-Anusha27" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i data-lucide="github" aria-hidden="true"></i>
+        </a>
+        <a href="https://linkedin.com/in/anusha-ts" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i data-lucide="linkedin" aria-hidden="true"></i>
+        </a>
+        <a href="mailto:tsanusha27@gmail.com" aria-label="Email">
+          <i data-lucide="mail" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+  >
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Project Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-project-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="modal-project-kicker"></span>
+          <h2 class="modal-title" id="modal-project-title"></h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close project details">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Populated dynamically by js/main.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Zoom Lightbox -->
+  <div
+    class="lightbox-backdrop"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+    hidden
+  >
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightbox-counter">1 / 4</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close screenshot viewer">
+        <i data-lucide="x" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous screenshot">
+        <i data-lucide="chevron-left" aria-hidden="true"></i>
+      </button>
+
+      <figure class="lightbox-figure" id="lightbox-figure">
+        <div class="lightbox-frame" id="lightbox-frame">
+          <img id="lightbox-img" src="" alt="">
+        </div>
+        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+      </figure>
+
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next screenshot">
+        <i data-lucide="chevron-right" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
